@@ -39,13 +39,14 @@
           ': independent schema edits, migrations, and deploys per service.',
         ': dữ liệu của nhau phải lấy qua API hoặc event, chấp nhận eventual consistency.':
           ': cross-service data moves via APIs or events, accepting eventual consistency.',
-        'KBM hiện ở bên trái: Core và Academic dùng chung database — thứ tự tách ở Hình 10.4.':
-          'KBM is currently on the left: Core and Academic share one database — split sequence in Figure 10.4.'
+        'KBM hiện ở bên trái: Core và Academic dùng chung database — các chiến lược tách ở Hình 10.4.':
+          'KBM is currently on the left: Core and Academic share one database — split strategies in Figure 10.4.'
       },
       'fig-10-4': {
         'View ẩn cấu trúc bảng thật': 'View hides raw table structure',
         'rủi ro thấp · nỗ lực thấp': 'low risk · low effort',
         'gọi API thay vì truy vấn thẳng': 'call API instead of direct SQL',
+        'gồm Database Wrapping Service (Ch.7)': 'incl. Database Wrapping Service (Ch.7)',
         'rủi ro TB · nỗ lực TB': 'med risk · med effort',
         'khi không còn truy vấn chéo': 'once cross-queries are gone',
         'sao chép qua event': 'replicate via events',

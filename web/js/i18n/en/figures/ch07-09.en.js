@@ -89,8 +89,6 @@
         'schema riêng, cùng DB server': 'separate schemas on same DB server',
         'sao chép sang DB mới, đồng bộ bằng sự kiện hoặc CDC': 'replicate to new DB, sync via events or CDC',
         'DB server riêng cho từng service': 'dedicated DB server per service',
-        'ít rủi ro, còn coupling': 'low risk, some coupling',
-        'cô lập tối đa, tốn công nhất': 'max isolation, highest effort',
         'KBM chọn hướng schema trước — 3 bước': 'KBM’s Schema-First Path — 3 Steps',
         'Bước 1 · Separate Schema': 'Step 1 · Separate Schema',
         '; đọc chéo tạm qua view': '; temporary cross-reads via views',

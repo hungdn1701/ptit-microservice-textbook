@@ -125,7 +125,7 @@
         'Tầng giao diện (frontend)': 'Frontend Layer',
         'Tầng biên (gateway)': 'Edge / Gateway Layer',
         'Spring Cloud · định tuyến HTTP': 'Spring Cloud · HTTP routing',
-        'Go · định tuyến TCP/UDP cho lab': 'Go · TCP/UDP lab routing',
+        'Go · định tuyến theo hostname cho DevOps Lab': 'Go · hostname routing for DevOps Lab',
         'Tầng domain service': 'Domain Services Layer',
         'luyện tập, thi': 'practice, exams',
         'khóa học, điểm, bài tập': 'courses, grades, tasks',
